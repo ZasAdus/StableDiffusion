@@ -1,0 +1,7 @@
+accelerate>=0.34
+datasets>=2.20
+diffusers>=0.30,<1.0
+numpy>=1.26
+pillow>=10.0
+torch>=2.2
+transformers>=4.44,<5
